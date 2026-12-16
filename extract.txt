@@ -1,0 +1,1 @@
+Steps: opened the chart page in headless Chromium (Playwright); captured the page's network responses and HTML; located the revenue value for each date code (D01, D02, ...) in the page's own data; converted units to whole dollars; wrote report.json. Script: ga6_watcher.py
